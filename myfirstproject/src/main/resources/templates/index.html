@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Simple Calculator</h2>
+
+    <form action="/yashas" method="post">
+        <input type="number" name="a" placeholder="Enter first number" required>
+        <input type="number" name="b" placeholder="Enter second number" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3 th:if="${result}">
+        Result: <span th:text="${result}"></span>
+    </h3>
+</div>
+
+</body>
+</html>
